@@ -1,0 +1,14 @@
+torch==2.0.0
+torchvision
+
+transformers==4.30.0
+accelerate
+
+albumentations
+segmentation-models-pytorch
+timm
+
+opencv-python-headless
+Pillow
+tqdm
+numpy
